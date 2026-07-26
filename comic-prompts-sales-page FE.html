@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>400+ Romance Comic Story Prompts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pink: #ff6f91;
+    --pink-deep: #e8557a;
+    --pink-pale: #fff0f4;
+    --sun: #ffc94d;
+    --sun-pale: #fff6e0;
+    --ink: #2c2733;
+    --ink-soft: #726b7a;
+    --white: #ffffff;
+    --line: #f1e9ec;
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--white);
+    color:var(--ink);
+    font-family:'Nunito', sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{
+    font-family:'Baloo 2', sans-serif;
+    color:var(--ink);
+    margin:0;
+    line-height:1.2;
+  }
+  .eyebrow{
+    font-family:'Nunito', sans-serif;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    font-size:.75rem;
+    font-weight:800;
+    color:var(--pink-deep);
+  }
+  p{margin:0 0 1rem 0;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 24px;}
+  section{padding:70px 0;}
+  .squiggle{
+    width:56px;height:6px;
+    background:var(--sun);
+    border-radius:10px;
+    margin:18px auto;
+  }
+  .squiggle.left{margin-left:0;}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-block;
+    font-family:'Baloo 2', sans-serif;
+    font-weight:700;
+    text-decoration:none;
+    padding:16px 38px;
+    border-radius:100px;
+    font-size:1.05rem;
+    transition:transform .15s ease;
+    color:#fff;
+    background:var(--pink);
+    box-shadow:0 10px 24px rgba(255,111,145,0.35);
+  }
+  .btn:hover{transform:translateY(-2px) rotate(-0.5deg);}
+  .btn-sub{
+    display:block;
+    text-align:center;
+    font-size:.85rem;
+    color:var(--ink-soft);
+    margin-top:12px;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    padding:70px 0 30px;
+    text-align:center;
+  }
+  .hero .badge{
+    display:inline-block;
+    background:var(--sun-pale);
+    color:#a97300;
+    font-family:'Baloo 2',sans-serif;
+    font-weight:700;
+    font-size:.85rem;
+    padding:8px 18px;
+    border-radius:100px;
+    margin-bottom:20px;
+  }
+  .hero h1{
+    font-size:clamp(2rem, 4.2vw, 3.1rem);
+    max-width:760px;
+    margin:0 auto 20px;
+  }
+  .hero h1 span{color:var(--pink);}
+  .hero-sub{
+    font-size:1.1rem;
+    color:var(--ink-soft);
+    max-width:600px;
+    margin:0 auto 30px;
+  }
+  .price-tag{
+    display:inline-flex;
+    align-items:baseline;
+    gap:10px;
+    margin-bottom:24px;
+  }
+  .price-tag .old{
+    text-decoration:line-through;
+    color:#c9c1cc;
+    font-size:1.05rem;
+  }
+  .price-tag .new{
+    font-family:'Baloo 2',sans-serif;
+    font-size:1.9rem;
+    font-weight:800;
+    color:var(--pink-deep);
+  }
+
+  /* ---------- 8 parts + mockup section ---------- */
+  .parts-section{
+    background:var(--pink-pale);
+    border-radius:32px;
+    margin:0 24px;
+    padding:60px 40px;
+  }
+  .parts-inner{max-width:1060px;margin:0 auto;}
+  .parts-section .section-head{margin-bottom:36px;}
+  .parts-layout{
+    display:grid;
+    grid-template-columns:1.1fr 1fr;
+    gap:44px;
+    align-items:center;
+  }
+  .mockup-frame{
+    border-radius:20px;
+    overflow:hidden;
+    background:#fff;
+    padding:10px;
+    box-shadow:0 16px 36px rgba(232,85,122,0.18);
+    max-width:560px;
+    margin:0 auto;
+  }
+  .mockup-frame img{
+    border-radius:14px;
+    width:100%;
+  }
+  .parts-list{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  .part-row{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    background:#fff;
+    border-radius:14px;
+    padding:12px 16px;
+    box-shadow:0 4px 14px rgba(44,39,51,0.05);
+  }
+  .part-row .num{
+    font-family:'Baloo 2',sans-serif;
+    font-weight:800;
+    color:var(--pink);
+    font-size:1.05rem;
+    width:28px;
+  }
+  .part-row .title{
+    font-weight:700;
+    font-size:.95rem;
+    color:var(--ink);
+  }
+  @media (max-width:820px){
+    .parts-layout{grid-template-columns:1fr;}
+    .parts-section{margin:0 12px;padding:40px 22px;border-radius:24px;}
+  }
+
+  /* ---------- Generic content sections ---------- */
+  .center{text-align:center;}
+  .narrow{max-width:680px;margin:0 auto;}
+  .section-head{text-align:center;margin-bottom:40px;}
+  .section-head h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-top:8px;}
+  .lede{font-size:1.02rem;color:var(--ink-soft);}
+
+  /* problem list */
+  .problem-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:14px 30px;
+    max-width:740px;
+    margin:0 auto;
+  }
+  .problem-item{
+    display:flex;
+    gap:10px;
+    align-items:flex-start;
+    font-size:.98rem;
+  }
+  .problem-item .x{color:var(--pink);font-weight:800;}
+  @media (max-width:700px){.problem-grid{grid-template-columns:1fr;}}
+
+  /* cards */
+  .card-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+  }
+  .card{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:28px 22px;
+  }
+  .card .icon{font-size:1.7rem;margin-bottom:12px;display:block;}
+  .card h3{font-size:1.1rem;margin-bottom:6px;}
+  .card p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+  @media (max-width:800px){.card-grid{grid-template-columns:1fr;}}
+
+  /* table */
+  table.fb{
+    width:100%;
+    border-collapse:collapse;
+    font-size:.95rem;
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+    border:1px solid var(--line);
+  }
+  table.fb th{
+    background:var(--pink-pale);
+    color:var(--pink-deep);
+    padding:14px 16px;
+    text-align:left;
+    font-family:'Baloo 2',sans-serif;
+  }
+  table.fb td{
+    padding:13px 16px;
+    border-bottom:1px solid var(--line);
+  }
+  table.fb tr:last-child td{border-bottom:none;}
+
+  .tag-cloud{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;}
+  .tag{
+    font-size:.85rem;
+    font-weight:600;
+    background:var(--pink-pale);
+    color:var(--pink-deep);
+    padding:7px 15px;
+    border-radius:100px;
+  }
+  .tag.alt{background:var(--sun-pale);color:#a97300;}
+
+  /* sample prompt card */
+  .story-card{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:20px;
+    box-shadow:0 14px 34px rgba(44,39,51,0.06);
+    overflow:hidden;
+    max-width:800px;
+    margin:0 auto;
+  }
+  .story-card-head{
+    background:var(--pink);
+    color:#fff;
+    padding:24px 30px;
+  }
+  .story-card-head .eyebrow{color:#ffe3ea;}
+  .story-card-head h3{color:#fff;font-size:1.3rem;margin-top:6px;}
+  .story-card-body{padding:28px 30px;}
+  .story-card-body h4{
+    font-family:'Baloo 2',sans-serif;
+    font-size:.85rem;
+    text-transform:uppercase;
+    letter-spacing:.04em;
+    color:var(--pink-deep);
+    margin-bottom:10px;
+  }
+  .prompt-box{
+    background:var(--pink-pale);
+    border-left:3px solid var(--pink);
+    border-radius:10px;
+    padding:16px 18px;
+    font-size:.92rem;
+    color:var(--ink);
+    margin-bottom:24px;
+  }
+  .trope-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;}
+  .trope-pills span{
+    font-size:.8rem;
+    background:var(--sun-pale);
+    color:#a97300;
+    padding:6px 14px;
+    border-radius:100px;
+    font-weight:600;
+  }
+  .try-note{font-size:.85rem;color:var(--ink-soft);text-align:center;margin-top:16px;}
+
+  /* bonuses */
+  .bonus-block{
+    display:grid;
+    grid-template-columns:96px 1fr;
+    gap:22px;
+    align-items:flex-start;
+    background:var(--pink-pale);
+    border-radius:20px;
+    padding:28px;
+    margin-bottom:20px;
+  }
+  .bonus-badge{
+    width:80px;height:80px;
+    border-radius:50%;
+    background:var(--sun);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Baloo 2',sans-serif;
+    font-weight:800;
+    font-size:.95rem;
+    color:#7a4c00;
+    text-align:center;
+  }
+  @media (max-width:640px){.bonus-block{grid-template-columns:1fr;}.bonus-badge{margin:0 auto;}}
+
+  /* value stack */
+  .stack{
+    max-width:520px;
+    margin:0 auto;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:20px;
+    box-shadow:0 14px 34px rgba(44,39,51,0.06);
+    padding:32px 36px;
+  }
+  .stack-row{
+    display:flex;
+    justify-content:space-between;
+    padding:11px 0;
+    border-bottom:1px dashed var(--line);
+  }
+  .stack-row.total{font-weight:800;border-bottom:none;padding-top:18px;}
+  .stack-row .val{color:var(--pink-deep);font-weight:700;}
+  .today-box{
+    text-align:center;
+    margin-top:18px;
+    padding:20px;
+    background:var(--ink);
+    border-radius:16px;
+    color:#fff;
+  }
+  .today-box .amt{font-family:'Baloo 2',sans-serif;font-size:2rem;color:var(--sun);}
+
+  /* faq */
+  .faq-item{border-bottom:1px solid var(--line);padding:18px 0;}
+  .faq-item h4{font-size:1rem;color:var(--ink);margin-bottom:6px;font-family:'Baloo 2',sans-serif;}
+  .faq-item p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+  /* guarantee */
+  .guarantee{
+    max-width:660px;
+    margin:0 auto;
+    text-align:center;
+    background:var(--pink-pale);
+    border-radius:24px;
+    padding:42px 38px;
+  }
+  .seal{
+    width:70px;height:70px;
+    border-radius:50%;
+    background:var(--sun);
+    display:flex;align-items:center;justify-content:center;
+    margin:0 auto 16px;
+    font-size:1.7rem;
+  }
+
+  /* final cta */
+  .scarcity{
+    font-size:.85rem;
+    font-weight:700;
+    color:var(--pink-deep);
+    background:var(--pink-pale);
+    display:inline-block;
+    padding:8px 20px;
+    border-radius:100px;
+    margin-bottom:20px;
+  }
+
+  .footer{
+    background:var(--ink);
+    color:#f7edf2;
+    padding:42px 0 32px;
+    margin-top:14px;
+  }
+  .footer .container{
+    max-width:1060px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+  .footer-links{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px 18px;
+  }
+  .footer-links a{
+    color:#fff;
+    text-decoration:none;
+    font-size:.9rem;
+    font-weight:700;
+    opacity:.92;
+  }
+  .footer-links a:hover{opacity:1;text-decoration:underline;}
+  .footer-copy{
+    margin-top:16px;
+    font-size:.82rem;
+    color:#d4c9d1;
+    text-align:center;
+  }
+
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+  .testi{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:22px;
+    font-size:.9rem;
+    color:var(--ink-soft);
+  }
+  .testi .stars{color:var(--sun);margin-bottom:10px;letter-spacing:2px;}
+  .testi .name{margin-top:12px;font-weight:700;color:var(--ink);}
+  @media (max-width:800px){.testi-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap">
+    <span class="badge">✨ 400+ Romance Comic Story Prompts</span>
+    <h1>Create <span>heartfelt</span>, emotional romance comics with just one prompt</h1>
+    <p class="hero-sub">Skip the blank page. Grab 400+ ready-to-use story prompts (plus cover art and scene prompts) and turn ideas into comics your readers can't stop scrolling.</p>
+
+    <div class="price-tag">
+      <span class="old">$281 value</span>
+      <span class="new">Today just $14</span>
+    </div>
+    <br>
+    <a href="#buy" class="btn">Get instant access — $14</a>
+    <span class="btn-sub">Secure checkout on WarriorPlus · Instant download · 7-day guarantee</span>
+  </div>
+</section>
+
+<!-- ================= ORIGIN STORY HOOK ================= -->
+<section>
+  <div class="wrap narrow center">
+    <span class="eyebrow">Before we go further</span>
+    <h2 style="margin-top:12px;">She started her webtoon three times. She finished it once.</h2>
+    <div class="squiggle"></div>
+    <p class="lede" style="text-align:left;">The first time, she had the perfect meet-cute in her head — a rainy bus stop, an umbrella shared by accident. She opened a blank document to outline it and got as far as the character's name before she froze.</p>
+    <p class="lede" style="text-align:left;">The second time, she skipped the outline and just started drawing. Six panels in, she realized she didn't actually know why her two leads liked each other. She deleted the file.</p>
+    <p class="lede" style="text-align:left;">The third time was different. Instead of starting from nothing, she started from a finished story — a full prompt with the trope, the emotional arc, and the ending already mapped out. She only had to make it hers.</p>
+    <p class="lede" style="text-align:left;font-weight:700;color:var(--ink);">That episode is the one she's still proud of. Not because a prompt did the drawing for her — but because for once, she didn't have to fight the blank page just to get to the part she actually loved.</p>
+    <p class="lede" style="text-align:left;">That's the exact gap 400+ Romance Comic Story Prompts was built to close.</p>
+  </div>
+</section>
+
+<!-- ================= WHY BORING ================= -->
+<section style="background:var(--sun-pale);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">The real problem</span>
+      <h2>Why most romance comics feel boring</h2>
+    </div>
+    <div class="problem-grid">
+      <div class="problem-item"><span class="x">✕</span><span>The plot feels rushed because there was no real outline behind it</span></div>
+      <div class="problem-item"><span class="x">✕</span><span>The couple has zero chemistry because there was no emotional build-up</span></div>
+      <div class="problem-item"><span class="x">✕</span><span>The trope's been used a thousand times, with nothing new added</span></div>
+      <div class="problem-item"><span class="x">✕</span><span>The characters feel flat with no backstory driving their choices</span></div>
+      <div class="problem-item"><span class="x">✕</span><span>The ending feels random instead of earned</span></div>
+      <div class="problem-item"><span class="x">✕</span><span>You burn out halfway through and the story never gets finished</span></div>
+    </div>
+    <p class="lede center" style="margin-top:32px;max-width:620px;margin-left:auto;margin-right:auto;">None of this is because you're not talented. It's because starting from nothing, every single time, is exhausting — and exhaustion is where good stories go to die.</p>
+  </div>
+</section>
+
+<!-- ================= SOLUTION ================= -->
+<section style="background:var(--pink);color:#fff;">
+  <div class="wrap narrow center">
+    <span class="eyebrow" style="color:#ffe3ea;">The solution</span>
+    <h2 style="color:#fff;margin-top:12px;">One prompt. One complete, emotional romance story.</h2>
+    <div class="squiggle" style="background:#fff;"></div>
+    <p class="lede" style="color:#ffe9ee;">400+ Romance Comic Story Prompts hands you a fully built story — title, genre, trope, and a complete master prompt — so you can go straight from idea to comic.</p>
+    <p class="lede" style="color:#ffe9ee;">No outlining. No writer's block. No staring at an empty page. Just pick a story, paste the prompt, and start creating.</p>
+  </div>
+</section>
+
+<!-- ================= WHY NOW / MARKET PROOF ================= -->
+<section>
+  <div class="wrap narrow">
+    <div class="section-head">
+      <span class="eyebrow">Why romance comics, why now</span>
+      <h2>Readers are already obsessed. They're just waiting for the next story.</h2>
+    </div>
+    <p class="lede" style="text-align:left;">Romance is the single most-read genre on webtoon and digital comic platforms today, pulling in a bigger share of readers than any other category.<sup>1</sup> The whole webtoon industry is growing fast, and romance is one of the segments growing quickest inside it.<sup>2</sup></p>
+    <p class="lede" style="text-align:left;">On romance-heavy platforms, readers skew female and mostly fall between 18 and 34 — an audience known for binge-reading a series start to finish and following creators from one story straight into the next.<sup>3</sup></p>
+    <p class="lede" style="text-align:left;">In other words: the appetite for emotional, well-paced romance comics isn't slowing down. The only real bottleneck is how fast a creator can turn a good idea into a finished, publishable story — which is exactly what this library shortcuts.</p>
+    <p style="font-size:.78rem;color:var(--ink-soft);margin-top:10px;">Sources: 1. Market.us Webtoons Market Report · 2. Mordor Intelligence Webtoons Market Report · 3. Marketintelo Webtoon Market Research Report</p>
+  </div>
+</section>
+
+<!-- ================= 8 PARTS + MOCKUP ================= -->
+<section>
+  <div class="wrap">
+    <div class="parts-section">
+      <div class="parts-inner">
+        <div class="section-head">
+          <span class="eyebrow">Everything inside</span>
+          <h2>8 story collections, one simple library</h2>
+          <p class="lede" style="margin-top:10px;">Every prompt is sorted into one of 8 romance worlds, delivered as easy digital files you open on any device.</p>
+        </div>
+        <div class="parts-layout">
+          <div class="mockup-frame">
+            <img src="https://raw.githubusercontent.com/maitriukawala-sketch/Comic-Story-FE/main/Mockup%20sales%20page.png" alt="400+ Romance Comic Story Prompts — 8 part collection shown on books, tablet and phone">
+          </div>
+          <div class="parts-list">
+            <div class="part-row"><span class="num">01</span><span class="title">Contemporary Romance</span></div>
+            <div class="part-row"><span class="num">02</span><span class="title">Enemies, Rivals &amp; Slow Burn</span></div>
+            <div class="part-row"><span class="num">03</span><span class="title">Billionaires, CEOs &amp; High Society</span></div>
+            <div class="part-row"><span class="num">04</span><span class="title">Fake Relationships &amp; Marriage Tropes</span></div>
+            <div class="part-row"><span class="num">05</span><span class="title">Fantasy &amp; Supernatural Romance</span></div>
+            <div class="part-row"><span class="num">06</span><span class="title">Adventure, Mystery &amp; Sci-Fi Romance</span></div>
+            <div class="part-row"><span class="num">07</span><span class="title">Emotional &amp; Heartfelt Romance</span></div>
+            <div class="part-row"><span class="num">08</span><span class="title">Unexpected Love Stories</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHAT MAKES IT DIFFERENT ================= -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Not just another prompt pack</span>
+      <h2>What makes this different</h2>
+    </div>
+    <div class="card-grid">
+      <div class="card"><span class="icon">✍️</span><h3>Handcrafted, not generic</h3><p>Every prompt is written with intention — no recycled filler, no random junk pasted together.</p></div>
+      <div class="card"><span class="icon">💗</span><h3>Real emotional depth</h3><p>Each story is built around genuine chemistry, believable conflict, and pacing that earns its ending.</p></div>
+      <div class="card"><span class="icon">🎬</span><h3>Cinematic by design</h3><p>Prompts are written to produce scenes that feel like a movie — lighting, atmosphere, mood, all included.</p></div>
+      <div class="card"><span class="icon">🧩</span><h3>Consistent storytelling</h3><p>Characters and plots hold together from the first panel to the last.</p></div>
+      <div class="card"><span class="icon">⚡</span><h3>One prompt does it all</h3><p>No stitching five prompts together. One master prompt carries the whole story.</p></div>
+      <div class="card"><span class="icon">🏆</span><h3>A real quality bar</h3><p>Built to match the romance comics that top the charts, not a shortcut version of them.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MAIN PRODUCT BREAKDOWN ================= -->
+<section style="background:var(--pink-pale);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">The main product</span>
+      <h2>400+ complete romance comic story prompts</h2>
+    </div>
+    <div class="narrow center" style="margin-bottom:36px;">
+      <p class="lede">Every story inside includes four things, laid out the same clean way, every time:</p>
+    </div>
+    <div class="card-grid">
+      <div class="card"><span class="icon">📖</span><h3>Story title</h3><p>A ready-made title so you're never stuck naming your comic.</p></div>
+      <div class="card"><span class="icon">💌</span><h3>Romance genre</h3><p>Instantly know the world and tone the story lives in.</p></div>
+      <div class="card"><span class="icon">🔑</span><h3>Romance trope</h3><p>The emotional engine of the story, clearly labeled.</p></div>
+      <div class="card"><span class="icon">🪄</span><h3>Complete master prompt</h3><p>One detailed prompt that generates the entire story in one shot.</p></div>
+    </div>
+
+    <div class="center" style="margin-top:40px;">
+      <span class="eyebrow">Story worlds included</span>
+      <div class="tag-cloud" style="margin-top:16px;max-width:800px;margin-left:auto;margin-right:auto;">
+        <span class="tag">CEO Romance</span><span class="tag alt">Billionaire Romance</span><span class="tag">Enemies to Lovers</span>
+        <span class="tag alt">Friends to Lovers</span><span class="tag">Second Chance Romance</span><span class="tag alt">Small Town Romance</span>
+        <span class="tag">Office Romance</span><span class="tag alt">Fake Relationship</span><span class="tag">Marriage Contract</span>
+        <span class="tag alt">Royal Romance</span><span class="tag">Fantasy Romance</span><span class="tag alt">Time Travel Romance</span>
+        <span class="tag">Mafia Romance</span><span class="tag alt">Bodyguard Romance</span><span class="tag">Doctor Romance</span>
+        <span class="tag alt">Teacher Romance</span><span class="tag">Single Parent Romance</span><span class="tag alt">Childhood Sweethearts</span>
+        <span class="tag">Wedding Romance</span><span class="tag alt">Slow Burn Romance</span><span class="tag">Forbidden Love</span>
+        <span class="tag alt">Vacation Romance</span><span class="tag">Celebrity Romance</span><span class="tag alt">+ hundreds more</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SAMPLE PROMPT SHOWCASE ================= -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">See it for yourself</span>
+      <h2>Here's an actual prompt from inside the library</h2>
+      <p class="lede" style="margin-top:12px;">Copy it into any AI tool — ChatGPT, Claude, Midjourney, or your favorite image generator — and watch the story come to life.</p>
+    </div>
+
+    <div class="story-card">
+      <div class="story-card-head">
+        <span class="eyebrow">Story #002</span>
+        <h3>I Married a Stranger to Save My Family</h3>
+      </div>
+      <div class="story-card-body">
+        <div class="trope-pills">
+          <span>Contract Marriage</span><span>Family Drama</span><span>Slow Burn</span><span>Emotional Romance</span>
+        </div>
+
+        <h4>🖼 Story cover image prompt</h4>
+        <div class="prompt-box">
+          Create a breathtaking romance comic cover in a semi-realistic webtoon/manhwa art style. A luxurious wedding hall decorated with elegant white flowers and golden chandeliers. A beautiful young woman wearing a stunning wedding gown looks nervous as she stands beside a calm, handsome man in a perfectly tailored black suit. Although they are newly married, they appear like complete strangers, leaving a noticeable emotional distance between them. Soft sunlight enters through the grand windows, creating a warm yet bittersweet atmosphere. Their families can be seen blurred in the background, while the couple remains the clear focus. Capture emotions of uncertainty, hope, and destiny. Highly detailed faces, cinematic lighting, polished illustration, romantic mood, vertical comic cover composition, no text, no watermark.
+        </div>
+
+        <h4>📝 Master story prompt</h4>
+        <div class="prompt-box">
+          Write a long, emotionally captivating romance comic titled "I Married a Stranger to Save My Family." Create two unforgettable protagonists with detailed appearances, personalities, strengths, flaws, dreams, fears, and emotional backstories. The heroine agrees to marry a wealthy stranger to protect her family from financial ruin, expecting nothing more than a business arrangement. However, as they begin living together, she slowly discovers that her husband is carrying painful secrets and emotional scars hidden beneath his calm exterior. Let their relationship grow naturally through trust, patience, shared responsibilities, heartfelt conversations, and small acts of kindness instead of instant romance. Include realistic family dynamics, meaningful supporting characters, emotional conflicts, unexpected but believable twists, genuine character development, beautiful settings, natural dialogue, and a deeply satisfying ending that celebrates love, sacrifice, and healing. Make the story cinematic, realistic, emotionally rich, and unforgettable.
+        </div>
+
+        <p class="try-note">This is 1 of 400+ complete stories inside the library — every one built the exact same way, ready to paste and create.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BENEFITS ================= -->
+<section style="background:var(--pink-pale);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Why it matters</span>
+      <h2>What this actually gives you</h2>
+    </div>
+    <div class="card-grid">
+      <div class="card"><span class="icon">⏱</span><h3>Hours back in your week</h3><p>Skip the brainstorming and outlining stage completely, and go straight to creating.</p></div>
+      <div class="card"><span class="icon">💡</span><h3>Never run out of ideas</h3><p>400+ stories means you can publish consistently without ever feeling stuck.</p></div>
+      <div class="card"><span class="icon">❤️</span><h3>Comics readers actually feel</h3><p>Built-in emotional depth means your audience connects, comments, and comes back.</p></div>
+      <div class="card"><span class="icon">🚀</span><h3>Faster path to publishing</h3><p>Turn an idea into a finished comic in a fraction of the time it used to take.</p></div>
+      <div class="card"><span class="icon">🎨</span><h3>Works with your style</h3><p>Use the prompts as-is or adapt them to your own art style and voice.</p></div>
+      <div class="card"><span class="icon">📈</span><h3>Room to scale</h3><p>Enough material to build a whole catalog of series, not just one comic.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURES VS BENEFITS ================= -->
+<section>
+  <div class="wrap narrow">
+    <div class="section-head">
+      <span class="eyebrow">In plain terms</span>
+      <h2>Features vs. benefits</h2>
+    </div>
+    <table class="fb">
+      <tr><th>Feature</th><th>What it means for you</th></tr>
+      <tr><td>400+ complete story prompts</td><td>Never face a blank page again — a story is always ready</td></tr>
+      <tr><td>Story title, genre, trope &amp; master prompt</td><td>Everything organized so you find the right story in seconds</td></tr>
+      <tr><td>One prompt generates the full story</td><td>No stitching multiple prompts together — total time saved</td></tr>
+      <tr><td>Handcrafted, emotionally rich writing</td><td>Comics that make readers feel something, not skim past</td></tr>
+      <tr><td>50 luxury cover prompts (bonus)</td><td>Covers that stop the scroll and pull readers in instantly</td></tr>
+      <tr><td>50 scene builder prompts (bonus)</td><td>Nail your key emotional moments without overthinking them</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ================= WHAT YOU CAN CREATE ================= -->
+<section style="background:var(--pink-pale);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Where this goes</span>
+      <h2>What you can create with it</h2>
+    </div>
+    <div class="tag-cloud">
+      <span class="tag">Webtoon Series</span><span class="tag alt">Romance Comics</span><span class="tag">Graphic Novels</span>
+      <span class="tag alt">Instagram Comics</span><span class="tag">TikTok Comic Videos</span><span class="tag alt">Pinterest Story Pins</span>
+      <span class="tag">Facebook Story Content</span><span class="tag alt">YouTube Comic Videos</span><span class="tag">Digital Books</span>
+      <span class="tag alt">Print Books</span><span class="tag">Visual Novels</span><span class="tag alt">Manga Projects</span>
+      <span class="tag">Personal Creative Projects</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PERFECT FOR ================= -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Made for you</span>
+      <h2>Who this is perfect for</h2>
+    </div>
+    <div class="tag-cloud">
+      <span class="tag">Comic Creators</span><span class="tag alt">Webtoon Artists</span><span class="tag">Manga Artists</span>
+      <span class="tag alt">Manhwa Creators</span><span class="tag">AI Comic Creators</span><span class="tag alt">Content Creators</span>
+      <span class="tag">Story Writers</span><span class="tag alt">Character Designers</span><span class="tag">Indie Authors</span>
+      <span class="tag alt">Digital Product Sellers</span><span class="tag">KDP Publishers</span><span class="tag alt">Social Media Creators</span>
+      <span class="tag">Creative Hobbyists</span>
+    </div>
+    <p class="lede center narrow" style="margin-top:28px;">Whether you've never written a story in your life or you've been creating comics for years, every prompt is written so you only need to copy, paste, and create.</p>
+  </div>
+</section>
+
+<!-- ================= BONUSES ================= -->
+<section style="background:var(--pink-pale);">
+  <div class="wrap narrow">
+    <div class="section-head">
+      <span class="eyebrow">Free today only</span>
+      <h2>Your fast-action bonuses</h2>
+    </div>
+
+    <div class="bonus-block">
+      <div class="bonus-badge">Bonus #1</div>
+      <div>
+        <h3>50 luxury romance comic cover prompts</h3>
+        <p class="lede" style="margin-top:8px;">Premium cover prompts built for stunning, scroll-stopping covers — luxury environments, beautiful couples, cinematic lighting, and rich character detail in a premium Korean webtoon/manhwa style. Perfect for the cover that decides whether someone clicks or scrolls past.</p>
+      </div>
+    </div>
+
+    <div class="bonus-block">
+      <div class="bonus-badge">Bonus #2</div>
+      <div>
+        <h3>50 romance scene builder prompts</h3>
+        <p class="lede" style="margin-top:8px;">Beautiful, ready-made scene prompts for first meetings, confessions, first kisses, rain romance, beach romance, proposals, weddings, cozy home moments, festivals, and happy endings — built to create emotional, cinematic scenes with premium detail.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VALUE STACK ================= -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Let's add it up</span>
+      <h2>Why this is worth far more than $14</h2>
+    </div>
+    <div class="stack">
+      <div class="stack-row"><span>400+ Romance Comic Story Prompts</span><span class="val">$197</span></div>
+      <div class="stack-row"><span>Bonus #1 — 50 Luxury Cover Prompts</span><span class="val">$47</span></div>
+      <div class="stack-row"><span>Bonus #2 — 50 Scene Builder Prompts</span><span class="val">$37</span></div>
+      <div class="stack-row total"><span>Total real value</span><span class="val">$281</span></div>
+      <div class="today-box">
+        <p style="margin:0;font-size:.85rem;color:var(--sun);">Today's price</p>
+        <div class="amt">Only $14</div>
+      </div>
+    </div>
+    <p class="lede center" style="margin-top:28px;">One good comic idea can take you hours to develop. This gives you 400+ of them for less than the price of a takeout dinner.</p>
+    <div class="center" style="margin-top:22px;">
+      <a href="#buy" class="btn">Yes, I want this for $14</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq">
+  <div class="wrap narrow">
+    <div class="section-head">
+      <span class="eyebrow">Common questions</span>
+      <h2>Frequently asked questions</h2>
+    </div>
+
+    <div class="faq-item"><h4>1. Do I need writing experience to use this?</h4><p>No. Every prompt is written to work as-is. If you can copy and paste, you can create a full story.</p></div>
+    <div class="faq-item"><h4>2. Do I need to be an artist to use this?</h4><p>No. The prompts work for artists, AI comic creators, and anyone using art tools or illustrators to bring the story to life.</p></div>
+    <div class="faq-item"><h4>3. What exactly do I receive?</h4><p>Digital files with 400+ story prompts organized into 8 parts, plus your two bonuses, delivered instantly after checkout.</p></div>
+    <div class="faq-item"><h4>4. Can I use these prompts with any AI tool?</h4><p>Yes. They work with ChatGPT, Claude, and any AI writing or image tool you already use.</p></div>
+    <div class="faq-item"><h4>5. Are these prompts unique, or generic AI junk?</h4><p>Every prompt is handcrafted with real story structure, emotional pacing, and consistent characters — not random filler.</p></div>
+    <div class="faq-item"><h4>6. Can I sell the comics I create with these prompts?</h4><p>Yes, the comics and stories you create are yours to publish and sell as your own work.</p></div>
+    <div class="faq-item"><h4>7. Will these work for Webtoon, TikTok, or Instagram?</h4><p>Yes. The library supports long-form series as well as short, scroll-friendly formats.</p></div>
+    <div class="faq-item"><h4>8. How are the prompts organized?</h4><p>Into 8 parts by romance world — from contemporary and enemies-to-lovers to fantasy and unexpected love stories.</p></div>
+    <div class="faq-item"><h4>9. What if I don't like a particular story?</h4><p>With 400+ prompts across 8 collections, you've got hundreds of alternatives to choose from instead.</p></div>
+    <div class="faq-item"><h4>10. Can I customize the prompts?</h4><p>Yes. Use them exactly as written, or tweak names, settings, and details to fit your vision.</p></div>
+    <div class="faq-item"><h4>11. Is this a one-time payment?</h4><p>Yes. You pay once and the entire library, including both bonuses, is yours to keep.</p></div>
+    <div class="faq-item"><h4>12. How fast will I get access?</h4><p>Instantly. As soon as your order is complete, your download link is ready.</p></div>
+    <div class="faq-item"><h4>13. Do I need any special software?</h4><p>No. Just a document viewer and whichever AI or art tool you already use.</p></div>
+    <div class="faq-item"><h4>14. Is there a guarantee?</h4><p>Yes, a 7-day money-back guarantee. Full details are below.</p></div>
+    <div class="faq-item"><h4>15. What if I have more questions before I buy?</h4><p>Reach out through the support contact on the checkout page and you'll hear back before you need to decide.</p></div>
+  </div>
+</section>
+
+<!-- ================= GUARANTEE ================= -->
+<section style="background:var(--pink-pale);">
+  <div class="wrap">
+    <div class="guarantee">
+      <div class="seal">🛡️</div>
+      <span class="eyebrow">Zero risk</span>
+      <h2 style="margin-top:10px;">7-day money-back guarantee</h2>
+      <p class="lede" style="margin-top:14px;">Try the full library for 7 days. If it doesn't help you create better, faster, more emotional romance comics, just ask for a refund. No hard feelings, no complicated forms.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CLOSE ================= -->
+<section id="buy" class="center">
+  <div class="wrap narrow">
+    <span class="scarcity">⏳ Price rises after this launch window closes</span>
+    <h2>Your next romance comic is one prompt away</h2>
+    <div class="squiggle"></div>
+    <p class="lede" style="max-width:560px;margin-left:auto;margin-right:auto;">You already have the passion for storytelling. Now you have 400+ complete stories, 50 premium covers, and 50 emotional scenes ready whenever you are. The only thing left is to start.</p>
+
+    <div class="price-tag" style="margin-top:18px;">
+      <span class="old">$281 value</span>
+      <span class="new">Today just $14</span>
+    </div>
+    <br>
+    <a href="#buy" class="btn">Get instant access now — $14</a>
+    <span class="btn-sub">Instant download · Works with any AI tool · 7-day money-back guarantee</span>
+
+    <div style="max-width:600px;margin:50px auto 0;text-align:left;background:var(--pink-pale);border-radius:20px;padding:28px 32px;">
+      <p class="lede" style="color:var(--ink);margin-bottom:10px;"><strong>P.S.</strong> — Somewhere right now, someone's reading your competitor's romance comic instead of yours, simply because they finished a story faster.</p>
+      <p class="lede" style="color:var(--ink);margin-bottom:10px;">My Gmail: <a href="mailto:maitriukawala@gmail.com" style="color:var(--pink-deep);font-weight:700;">maitriukawala@gmail.com</a></p>
+      <p class="lede" style="color:var(--ink);margin-bottom:0;">If you have any query, contact me at <a href="mailto:maitriukawala@gmail.com" style="color:var(--pink-deep);font-weight:700;">maitriukawala@gmail.com</a>. You already have the passion, the eye for a beautiful panel, and the drive to build something readers love. This just removes the one thing standing between your next idea and your next finished comic — the blank page. For $14, that's the whole trade.</p>
+    </div>
+  </div>
+</section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="#buy">Purchase License</a>
+                <a href="#faq">FAQ</a>
+                <a href="https://www.nextwiseai.com/support">Support</a>
+                <a href="https://www.nextwiseai.com/privacy">Privacy Policy</a>
+                <a href="https://www.nextwiseai.com/disclaimer">Disclaimer</a>
+            </div>
+            <p class="footer-copy">© 2026 Comic Story Prompts. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
